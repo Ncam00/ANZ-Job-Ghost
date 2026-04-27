@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# API keys / secrets — NEVER commit these
+.env
+.env.*
+
+# Generated outputs (optional — remove lines below if you want to commit results)
+job_context.json
+TAILORED_RESUME.md
+COVER_LETTER.md
+
+# OS
+.DS_Store
+Thumbs.db
